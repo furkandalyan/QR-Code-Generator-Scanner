@@ -1,2 +1,3 @@
-# QR-Code-Generator-Scanner
-A Python-based QR code application built with Tkinter and OpenCV. Generate custom QR codes, scan from image files, or read them live using your webcam. Includes color and size customization options.
+This project is a simple yet powerful QR code tool built with Python, Tkinter, and OpenCV.
+It allows users to generate QR codes with customizable colors and sizes, save them as PNG/JPG, scan from existing images, or read them in real time via webcam.
+Designed to be user-friendly and fast.
